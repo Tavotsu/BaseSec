@@ -51,7 +51,7 @@ node dist/index.js scan ./src
 
 ```bash
 basesec --version
-# outputs: basesec/0.2.1
+# outputs: basesec/0.2.2
 
 basesec scan --help
 ```

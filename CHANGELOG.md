@@ -2,6 +2,15 @@
 
 All notable changes to BaseSec are documented in this file.
 
+## [0.2.2] - 2026-12-29
+
+### Security
+- **Resolved open Dependabot & audit advisories in dev/transitive dependencies**:
+  - **GHSA-p4f5-76q4-ffq7 / CVE-2026-140097** (`vite`, critical) — bumped `vite` override from `8.1.6` to `8.1.7` (with Rolldown `1.1.8`) to fix RCE on network-exposed dev servers.
+  - **GHSA-rfgr-cjwv-66j6** (`semver`, moderate) — added `semver` override pinned to `7.8.6` to fix ReDoS in range parsing.
+- **Hardened GitHub Actions CI workflow permissions**:
+  - Added explicit top-level `permissions: contents: read` to `.github/workflows/ci.yml` to address CodeQL `actions/missing-workflow-permissions`.
+
 ## [0.2.1] - 2026-11-28
 
 ### Security
@@ -217,6 +226,7 @@ All notable changes to BaseSec are documented in this file.
 - Basic rule registry and loader
 - Terminal and JSON formatters
 
+[0.2.2]: https://github.com/Tavotsu/BaseSec/releases/tag/v0.2.2
 [0.2.1]: https://github.com/Tavotsu/BaseSec/releases/tag/v0.2.1
 [0.2.0]: https://github.com/Tavotsu/BaseSec/releases/tag/v0.2.0
 [0.1.0]: https://github.com/tavotsu/basesec/releases/tag/v0.1.0
